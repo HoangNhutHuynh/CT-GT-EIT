@@ -1,0 +1,9 @@
+torch>=2.0.0
+torch-geometric>=2.4.0
+torchmetrics>=1.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+h5py>=3.8.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+pandas>=2.0.0

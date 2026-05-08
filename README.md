@@ -182,7 +182,7 @@ If this work is useful to your research, please cite:
              Reconstruction on Conformal {FEM} Meshes},
   author  = {Huynh, Hoang Nhut and Nguyen Diep, Quoc Tuan and
              Huynh, Thanh Ven and Ching, Congo Tak Shing and Tran, Trung Nghia},
-  journal = {Scientific Reports},
+  journal = {Under review},
   year    = {2026},
   doi     = {10.XXXX/XXXXXXX}
 }

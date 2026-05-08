@@ -8,9 +8,7 @@
 Official implementation of:
 
 > **CT-Informed Graph Transformer for Anatomy-Aware Lung EIT Reconstruction on Conformal FEM Meshes**  
-> Hoang Nhut Huynh, Quoc Tuan Nguyen Diep, Thanh Ven Huynh, Congo Tak Shing Ching, Trung Nghia Tran  
-> *Scientific Reports*, 2026  
-> [[Paper]](https://doi.org/XXXXXXXX) &nbsp;|&nbsp; [[Dataset]](https://doi.org/10.5281/zenodo.3757476)
+> Hoang Nhut Huynh, Quoc Tuan Nguyen Diep, Thanh Ven Huynh, Congo Tak Shing Ching, Trung Nghia Tran
 
 ---
 

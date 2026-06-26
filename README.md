@@ -178,7 +178,7 @@ If this work is useful to your research, please cite:
 @article{huynh2026eitgt,
   title   = {CT-Informed Graph Transformer for Anatomy-Aware Lung {EIT}
              Reconstruction on Conformal {FEM} Meshes},
-  author  = {Huynh, Hoang Nhut and Nguyen Diep, Quoc Tuan and
+  author  = {Huynh, Hoang Nhut and Nguyen Diep, Quoc Tuan and Anh Tu, Tran and
              Huynh, Thanh Ven and Ching, Congo Tak Shing and Tran, Trung Nghia},
   journal = {Under review},
   year    = {2026},

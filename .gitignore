@@ -10,6 +10,7 @@ CT2.mat
 # cached graphs, checkpoints and large volumes
 cache*/*.pt
 cache_cv/
-runs_cv/
+runs_cv/*/best.pt
+runs_cv/*/log.txt
 last.pt
 volumes_*.mat

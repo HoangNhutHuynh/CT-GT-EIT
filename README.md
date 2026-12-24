@@ -1,6 +1,6 @@
 # EIT-GT: learned refinement of one-step lung EIT images (code, splits, weights, results)
 
-Code for the revised manuscript "CT-informed graph transformer for two-dimensional lung EIT reconstruction on thorax-fitted meshes: a simulation study with a porcine transfer test". It replaces the code published with the first submission, whose numbers are withdrawn. The complete archive with all trained weights will be on Zenodo (DOI to be added).
+Code for the revised manuscript "CT-informed graph transformer for two-dimensional lung EIT reconstruction on thorax-fitted meshes". It replaces the code published with the first submission, whose numbers are withdrawn. The complete archive with all trained weights will be on Zenodo (DOI to be added).
 
 ## Contents
 
@@ -12,7 +12,7 @@ Code for the revised manuscript "CT-informed graph transformer for two-dimension
 | `evaluate.py`, `analyze.py` | test metrics, tables |
 | `robustness.py` | test slices simulated again with a separate mesh, noise, displaced electrodes and other conductivity values; total variation (Fig. 6, Tables S3 and S4) |
 | `tune_classical.py`, `results16/tune_classical_results.csv` | regularization of the one-step image and weight of total variation, chosen on validation slices |
-| `cv.py` | optional: training and test with every scan held out in turn (not part of the paper) |
+| `cv.py`, `cv_threshold.py` | training and test with every scan held out once; thresholded one-step image for the same folds (Table S6) |
 | `pig_eit.py`, `pig_checks.py` | porcine PEEP recording: mesh, forward model, one-step image, networks; amplitude test and 21-frame check. Second recording: `--get if_data_2003/p1130122.get --stride 6 --scale 0.2` |
 | `render_3d.py`, `view3d.m` | 3D view of the CT anatomy (Fig. 1a-c); stacked 2D reconstructions (not used in the paper) |
 | `make_supp_figures.py` | Fig. 4c-f, Fig. 5f and a CT overview figure |
@@ -20,6 +20,7 @@ Code for the revised manuscript "CT-informed graph transformer for two-dimension
 | `mk_custom_model.m`, `Parallel_make_data_nii.m` | EIDORS mesh and data generation, see the note below |
 | `cache16/` | `splits.json`, `norm.json`, `index.csv`, `data_audit.json` |
 | `runs16/<run>/` | `config.json`, `history.csv`, `summary.json`, results per slice. Weights (`best.pt`) are included for the three runs of EIT-GT with 4 blocks and of Graph-ResNet-PE; the others are in the Zenodo archive |
+| `runs_cv/<fold>_<model>/` | cross-validation: the same files; the weights are in the Zenodo archive |
 | `results16/` | tables and porcine results |
 
 Run names: `eitgt_L<blocks>_H<heads>_d<features>_k<encoding vectors>_mse_a<alpha>`; `_noPE` no positional encoding, `_noNOSER` no one-step image, `_PE` Graph-ResNet with encoding, `_s1`, `_s2` further random seeds (no suffix: seed 42).
@@ -39,6 +40,8 @@ The MATLAB files need EIDORS 3.12. Set `EIDORS_PATH` in `Parallel_make_data_nii.
     python run_all.py --gpus 0,1 --workers 0
     python evaluate.py --gpu 0
     python analyze.py
+    python cv.py --gpus 0,1 --workers 0
+    python cv_threshold.py
     python robustness.py --every 5 --gpu 0
     python pig_eit.py --gpu 0 --scale 0.2 --out results16/pig_injury_scale0p2
 

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+# data that must be downloaded from their source
+*.nii
+*.nii.gz
+Covid/
+raw/
+if_data_2003/
+CT2.mat
+# cached graphs, checkpoints and large volumes
+cache*/*.pt
+cache_cv/
+runs_cv/
+last.pt
+volumes_*.mat

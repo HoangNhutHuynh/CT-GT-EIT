@@ -1,0 +1,66 @@
+{
+ "raw_dir": "raw",
+ "n_files": 2218,
+ "n_failed": 0,
+ "n_slices_used": 1840,
+ "n_empty_slices_excluded": 378,
+ "invalid_noser_slices_excluded": [],
+ "noser_abs_limit": 10.0,
+ "n_scans": 10,
+ "slices_per_scan": {
+  "1": 221,
+  "2": 150,
+  "3": 123,
+  "4": 238,
+  "5": 262,
+  "6": 180,
+  "7": 211,
+  "8": 191,
+  "9": 54,
+  "10": 210
+ },
+ "split_scans": {
+  "test": [
+   4,
+   8
+  ],
+  "val": [
+   3,
+   9
+  ],
+  "train": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   10
+  ]
+ },
+ "split_slices": {
+  "train": 1234,
+  "val": 177,
+  "test": 429
+ },
+ "n_meas": [
+  208
+ ],
+ "n_elem": {
+  "min": 8069,
+  "median": 13273.0,
+  "max": 15862
+ },
+ "conductivity_values": [
+  0.5,
+  0.8,
+  1.0
+ ],
+ "sigma_initial_range": [
+  -0.9769355654716492,
+  0.21260035037994385
+ ],
+ "lung_fraction_mean": 0.0694725305703775,
+ "pe_kmax": 64,
+ "raster": 128,
+ "seed": 42
+}

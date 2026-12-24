@@ -1,0 +1,53 @@
+{
+ "cache": "cache16",
+ "out": "runs16\\graph_resnet_d304",
+ "model": "graph_resnet",
+ "layers": 13,
+ "heads": 8,
+ "hidden": 304,
+ "k": 16,
+ "no_noser": false,
+ "no_pe": false,
+ "pix": "mse",
+ "alpha": 0.9,
+ "epochs": 100,
+ "patience": 15,
+ "bs": 1,
+ "accum": 4,
+ "lr": 0.0003,
+ "wd": 0.0001,
+ "warmup": 3,
+ "seed": 42,
+ "gpu": 1,
+ "workers": 0,
+ "no_amp": false,
+ "tqdm_pos": 1,
+ "max_batches": 0,
+ "amp": true,
+ "peak": 1.0,
+ "n_meas": 208,
+ "data_range": 0.5,
+ "device": "cuda:1",
+ "n_train": 1234,
+ "n_val": 177,
+ "n_test": 429,
+ "split_scans": {
+  "test": [
+   4,
+   8
+  ],
+  "val": [
+   3,
+   9
+  ],
+  "train": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   10
+  ]
+ },
+ "n_params": 2757585
+}

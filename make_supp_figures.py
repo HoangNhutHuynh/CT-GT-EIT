@@ -24,7 +24,7 @@ from matplotlib.colors import LinearSegmentedColormap
 OUT, RUNS = "results16", "runs16"
 SCAN = 4
 CT_SLICES = (80, 120, 131)                             # slices of scan 4 in the CT figure
-ALPHA_SLICES = ("s008_0156", "s004_0116", "s008_0103")  # the slices of the example figure in the paper
+ALPHA_SLICES = ("s008_0059", "s004_0092", "s008_0084")  # the slices of the example figure in the paper
 ALPHAS = ("0.75", "0.80", "0.85", "0.90", "0.95", "1.00")
 # relative conductivity 0.5 to 1.05: dark blue inclusion, blue lung, pale background; lightness rises steadily
 CMAP = LinearSegmentedColormap.from_list("sigma", [(0, "#0B2A55"), (.27, "#2E6095"), (.545, "#7DAFD4"), (.73, "#B5D3E8"),

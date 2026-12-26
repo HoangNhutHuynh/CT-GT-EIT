@@ -1,6 +1,6 @@
 # EIT-GT: learned refinement of one-step lung EIT images (code, splits, weights, results)
 
-Code for the revised manuscript "CT-informed graph transformer for two-dimensional lung EIT reconstruction on thorax-fitted meshes". It replaces the code published with the first submission, whose numbers are withdrawn. The complete archive with all trained weights, and the simulated data, will be on Zenodo (DOI to be added).
+Code for the revised manuscript "CT-informed graph transformer for two-dimensional lung EIT reconstruction on thorax-fitted meshes". It replaces the code published with the first submission, whose numbers are withdrawn. The complete archive with all trained weights, and the simulated data, will be on Figshare https://doi.org/10.6084/m9.figshare.35492680.v2.
 
 ## Contents
 
